@@ -1,0 +1,34 @@
+{
+  "baseline (always majority class)": {
+    "cv_accuracy_mean": 0.6268,
+    "cv_accuracy_std": 0.0046,
+    "test_accuracy": 0.6294,
+    "test_malignant_recall": 0.0,
+    "false_negatives": 53,
+    "false_positives": 0
+  },
+  "logistic regression": {
+    "cv_accuracy_mean": 0.9718,
+    "cv_accuracy_std": 0.016,
+    "test_accuracy": 0.965,
+    "test_malignant_recall": 0.9245,
+    "false_negatives": 4,
+    "false_positives": 1
+  },
+  "random forest": {
+    "cv_accuracy_mean": 0.9624,
+    "cv_accuracy_std": 0.0189,
+    "test_accuracy": 0.958,
+    "test_malignant_recall": 0.8868,
+    "false_negatives": 6,
+    "false_positives": 0
+  },
+  "gradient boosting": {
+    "cv_accuracy_mean": 0.9483,
+    "cv_accuracy_std": 0.016,
+    "test_accuracy": 0.965,
+    "test_malignant_recall": 0.9057,
+    "false_negatives": 5,
+    "false_positives": 0
+  }
+}
